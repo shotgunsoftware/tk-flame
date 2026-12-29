@@ -129,7 +129,7 @@ def bootstrap(engine_instance_name, context, app_path, app_args):
 
     # update the environment prior to launch
     os.environ["TOOLKIT_ENGINE_NAME"] = engine_instance_name
-    os.environ["TOOLKIT_CONTEXT"] = sgtk.context.serialize(context)
+    os.environ["TOOLKIT_CONTEXT"] = context.serialize(use_json=True)
 
     # ensure that we add the right location for the wiretap API.
     # on 2016 and above, we can use the one distributed with Flame

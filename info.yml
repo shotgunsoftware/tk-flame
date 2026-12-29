@@ -216,5 +216,5 @@ description: "Flow Production Tracking Integration in Flame"
 
 # Required minimum versions for this item to run
 requires_shotgun_version:
-requires_core_version: "v0.18.45"
+requires_core_version: "v0.19.0"
 minimum_python_version: "3.9"
