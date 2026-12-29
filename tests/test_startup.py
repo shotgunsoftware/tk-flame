@@ -52,7 +52,7 @@ class TestStartup(TankTestBase):
         Returns the expected environment variables dictionary for a Toolkit classic launch.
         """
         expected = dict(
-            TOOLKIT_CONTEXT=sgtk.context.create_empty(self.tk).serialize(),
+            TOOLKIT_CONTEXT=sgtk.context.create_empty(self.tk).serialize(use_json=True),
             TOOLKIT_ENGINE_NAME="tk-flame",
             TOOLKIT_FLAME_INSTALL_ROOT=self.FLAME_2018_INSTALL_ROOT,
             TOOLKIT_FLAME_VERSION="2018",

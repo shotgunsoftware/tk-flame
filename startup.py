@@ -111,7 +111,7 @@ class FlameLauncher(SoftwareLauncher):
             # its bootstrapping of SGTK during launch.
             env = {
                 "TOOLKIT_ENGINE_NAME": self.engine_name,
-                "TOOLKIT_CONTEXT": sgtk.context.serialize(self.context),
+                "TOOLKIT_CONTEXT": self.context.serialize(use_json=True),
             }
 
             # We also need to store the various components of the Flame

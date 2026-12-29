@@ -1682,7 +1682,7 @@ class FlameEngine(sgtk.platform.Engine):
 
         data = {}
         data["engine_instance"] = self.instance_name
-        data["serialized_context"] = sgtk.context.serialize(self.context)
+        data["serialized_context"] = self.context.serialize(use_json=True)
         data["instance"] = (
             instance if isinstance(instance, str) else instance.instance_name
         )
